@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-25T07:15:59.262Z",
+  "generated_at": "2026-12-02T07:13:19.214Z",
   "weeks": [
+    {
+      "iso_week": "2026-W49",
+      "year": 2026,
+      "week": 49,
+      "sent_date": "2026-12-02",
+      "lead": "EU-Entwaldungsverordnung: Ab 30. Dezember gilt die Pflicht für große und mittlere Unternehmen",
+      "item_count": 3,
+      "quick_hit_count": 3
+    },
     {
       "iso_week": "2026-W48",
       "year": 2026,

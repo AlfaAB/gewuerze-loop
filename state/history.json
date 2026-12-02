@@ -305,6 +305,44 @@
           "source_url": "https://www.presseportal.de/pm/111476/6396598"
         }
       ]
+    },
+    {
+      "iso_week": "2026-W49",
+      "sent_date": "2026-12-02",
+      "items": [
+        {
+          "title": "EU-Entwaldungsverordnung: Ab 30. Dezember gilt die Pflicht für große und mittlere Unternehmen",
+          "short_id": "eudr-geltungsbeginn-2026-12-30",
+          "source_url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days"
+        },
+        {
+          "title": "McCormick und Unilever: Verkauf von Colman's soll britische Freigabe sichern",
+          "short_id": "cma-mccormick-unilever-colmans-abhilfe-2026",
+          "source_url": "https://ingredientsnetwork.com/colman-s-offered-up-in-bid-to-push-through-news130310.html"
+        },
+        {
+          "title": "Kreuzkümmel: Preise in Unjha fallen um bis zu 14 Prozent",
+          "short_id": "kreuzkuemmel-unjha-preisrueckgang-nov-2026",
+          "source_url": "https://commodity-board.com/indian-jeera-prices-correct-sharply-as-heavy-stocks-meet-early-sowing"
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "RASFF KW 48: Pyrrolizidinalkaloide in Petersilie und Kümmel, Benzo(a)pyren in Bio-Paprika",
+          "short_id": "rasff-kw48-pa-bap-paprika-2026",
+          "source_url": "https://rasff.fruit-risk.com/week/2026-W48.html"
+        },
+        {
+          "title": "Kulinaria-Studie: Gen Z nutzt Fertigprodukte als Basis zum Abwandeln",
+          "short_id": "kulinaria-genz-convenience-studie-2026",
+          "source_url": "https://www.presseportal.de/pm/182723/6398517"
+        },
+        {
+          "title": "Tegut-Märkte werden umgeflaggt: letzter Verkaufstag bei den Rewe-Standorten am 19. Dezember",
+          "short_id": "tegut-umflaggung-edeka-rewe-dez-2026",
+          "source_url": "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50577-umflaggung-so-unterschiedlich-laeuft-der-umbau-der-tegut-filialen.html"
+        }
+      ]
     }
   ]
 }

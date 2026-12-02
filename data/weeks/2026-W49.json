@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "iso_week": "2026-W49",
+  "year": 2026,
+  "week": 49,
+  "sent_date": "2026-12-02",
+  "lead": "EU-Entwaldungsverordnung: Ab 30. Dezember gilt die Pflicht für große und mittlere Unternehmen",
+  "items": [
+    {
+      "id": "eudr-geltungsbeginn-2026-12-30",
+      "category": "regularien",
+      "title": "EU-Entwaldungsverordnung: Ab 30. Dezember gilt die Pflicht für große und mittlere Unternehmen",
+      "summary": "Die EU-Entwaldungsverordnung (EUDR) wird am 30.12.2026 für große und mittlere Marktteilnehmer verbindlich, für Kleinst- und Kleinunternehmen am 30.06.2027. Erfasst sind unter anderem Palmöl, Soja, Kakao und Kaffee. Eine Sorgfaltserklärung muss nur der Erstinverkehrbringer abgeben. Laut Bericht hat die Kommission eine dritte Verschiebung ausgeschlossen, und ab dem 30.12. kann der Zoll Sendungen ohne Referenz zur Sorgfaltserklärung anhalten. Zusätzliche Palmölderivate und löslicher Kaffee sind erst ab 30.12.2027 erfasst (Delegierte VO (EU) 2026/2102).",
+      "relevance": {
+        "folgen": "Betroffen ist der Betrieb dort, wo Mischungen Palmfett, Palmölderivate, Sojabestandteile oder Kakao enthalten. Wer diese Rohstoffe selbst aus Drittländern einführt, braucht ab dem 30.12. eine Sorgfaltserklärung, sonst droht das Festhalten der Ware beim Zoll. Wer im Inland zukauft, sollte bis dahin mit den Lieferanten klären, wie die Referenznummern weitergegeben werden.",
+        "chance": "Bei Würzmischungen und Trägerstoffen auf Palmfettbasis prüfen, ob sie sich auf nicht erfasste Fette umstellen lassen. Das senkt den Nachweisaufwand und kann im B2B-Vertrieb ein Argument sein."
+      },
+      "source": {
+        "url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days",
+        "name": "The European Post"
+      },
+      "tags": [
+        "eudr",
+        "palmöl",
+        "soja",
+        "kakao"
+      ],
+      "deadline": "2026-12-30"
+    },
+    {
+      "id": "cma-mccormick-unilever-colmans-abhilfe-2026",
+      "category": "markt",
+      "title": "McCormick und Unilever: Verkauf von Colman's soll britische Freigabe sichern",
+      "summary": "McCormick hat der britischen Wettbewerbsbehörde CMA am 25.11.2026 Abhilfemaßnahmen zur geplanten Übernahme des Großteils des Lebensmittelgeschäfts von Unilever angeboten, zu dem Knorr gehört. Laut Ingredients Network vom 01.12. ist das der Verkauf der Marke Colman's (trockene Saucen, Würzmischungen, Senf) an einen Käufer, den die CMA billigen muss. Die CMA sieht nach eigener Angabe Gründe, dass sie diese Zusagen oder eine geänderte Fassung annehmen könnte, sonst droht eine vertiefte Prüfung in Phase 2. In Phase 1 hatte sie Wettbewerbsbedenken bei trockenen Würzmischungen und Saucen festgestellt. Die Fallseite der CMA bestätigt das Angebot vom 25.11., nennt Colman's aber nicht.",
+      "relevance": {
+        "folgen": "Die Fusion kommt voran. Nach der von Ingredients Network wiedergegebenen Einschätzung der CMA wäre das zusammengeführte Unternehmen in Großbritannien mit Abstand der größte Anbieter von Trockenmischungen und -saucen. Mit McCormick (Schwartz, French's) und Knorr unter einem Dach dürfte der Wettbewerb um Regalplatz und Industriekunden auch in Deutschland härter werden. Kurzfristig muss der Betrieb nichts tun, sollte aber Konditionen und Listungen bei Händlern, die stark auf diese Marken setzen, im Blick behalten.",
+        "chance": "Gegenüber Handel und Gastronomie als unabhängiger Anbieter von Eigenmarken- und Spezialmischungen auftreten, für Abnehmer, die bei Fix-Produkten nicht von einem einzigen Großanbieter abhängen wollen."
+      },
+      "source": {
+        "url": "https://ingredientsnetwork.com/colman-s-offered-up-in-bid-to-push-through-news130310.html",
+        "name": "Ingredients Network"
+      },
+      "tags": [
+        "mccormick",
+        "unilever",
+        "knorr",
+        "cma"
+      ]
+    },
+    {
+      "id": "kreuzkuemmel-unjha-preisrueckgang-nov-2026",
+      "category": "rohstoff",
+      "title": "Kreuzkümmel: Preise in Unjha fallen um bis zu 14 Prozent",
+      "summary": "Laut CMB News sind die physischen Angebote für Kreuzkümmel in Unjha von etwa 2.961 USD/t auf 2.538 bis 2.697 USD/t gefallen, ein Minus von 8,9 bis 14,3 %. 98-prozentige Ware aus Gujarat steht bei 2,28 EUR/kg FOB, ägyptische Ware bei 3,65 EUR/kg FOB. Als Ursachen nennt der Bericht schwache NCDEX-Futures, Lagerbestände von geschätzt rund 3 Mio. Sack, die begonnene Aussaat in Gujarat und Rajasthan sowie um etwa ein Viertel gesunkene indische Exporte. Für die nächsten Wochen erwartet er einen schwachen bis volatilen Markt. Die Preise sind Richtwerte eines Marktinformationsdienstes.",
+      "relevance": {
+        "folgen": "Nach der im Oktober im Radar gemeldeten Rally und den Sorgen um die Aussaat bietet der Rückgang ein mögliches Fenster, um einen Teil des Bedarfs für das erste Halbjahr 2027 günstiger zu decken. Ganz aufschieben sollte man den Einkauf nicht: Bringt El Niño Trockenheit, können die Preise wieder steigen.",
+        "chance": "Keine direkte Produktidee. Wenn der günstigere Einkauf durchschlägt, kann der Preisvorteil allenfalls Aktionen für kreuzkümmelbetonte Mischungen stützen."
+      },
+      "source": {
+        "url": "https://commodity-board.com/indian-jeera-prices-correct-sharply-as-heavy-stocks-meet-early-sowing",
+        "name": "CMB News"
+      },
+      "tags": [
+        "kreuzkümmel",
+        "indien",
+        "ägypten",
+        "preise"
+      ]
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": "rasff-kw48-pa-bap-paprika-2026",
+      "title": "RASFF KW 48: Pyrrolizidinalkaloide in Petersilie und Kümmel, Benzo(a)pyren in Bio-Paprika",
+      "summary": "In KW 48 gab es RASFF-Meldungen zu PA in Bio-Petersilie aus Tunesien und in gemahlenem Kümmel aus Indien, zu Benzo(a)pyren in süßem Bio-Paprikapulver aus Spanien und zu Steinen in Saflor aus Syrien. Damit lohnt es sich, Prüfpläne und Lieferantenspezifikationen für diese Rohstoffe anzusehen.",
+      "source": {
+        "url": "https://rasff.fruit-risk.com/week/2026-W48.html",
+        "name": "RASFF-Daten (Aggregator fruit-risk.com)"
+      },
+      "tags": [
+        "rasff",
+        "pyrrolizidinalkaloide",
+        "paprika",
+        "petersilie"
+      ]
+    },
+    {
+      "id": "kulinaria-genz-convenience-studie-2026",
+      "title": "Kulinaria-Studie: Gen Z nutzt Fertigprodukte als Basis zum Abwandeln",
+      "summary": "Laut der qualitativen rheingold-Studie für Kulinaria Deutschland kochen 18- bis 30-Jährige lieber experimentell und nutzen Fertigprodukte als sichere Basis, die sie selbst abwandeln. Das ist ein Ansatz für Würzmischungen zum Verfeinern, aber keine repräsentative Erhebung.",
+      "source": {
+        "url": "https://www.presseportal.de/pm/182723/6398517",
+        "name": "Kulinaria Deutschland"
+      },
+      "tags": [
+        "gen z",
+        "convenience",
+        "studie"
+      ]
+    },
+    {
+      "id": "tegut-umflaggung-edeka-rewe-dez-2026",
+      "title": "Tegut-Märkte werden umgeflaggt: letzter Verkaufstag bei den Rewe-Standorten am 19. Dezember",
+      "summary": "Edeka hat 178 freigegebene Tegut-Märkte zum 1. November übernommen, Rewe bekommt 44 Standorte nach dem letzten Tegut-Verkaufstag am 19.12. Bestehende Tegut-Listungen fallen weg oder müssen mit den neuen Betreibern neu verhandelt werden.",
+      "source": {
+        "url": "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50577-umflaggung-so-unterschiedlich-laeuft-der-umbau-der-tegut-filialen.html",
+        "name": "Lebensmittel Praxis"
+      },
+      "tags": [
+        "tegut",
+        "edeka",
+        "rewe",
+        "handel"
+      ]
+    }
+  ],
+  "standing": [
+    {
+      "id": "ppwr",
+      "label": "PPWR",
+      "status": "unveraendert",
+      "summary": "Die PPWR gilt seit dem 12.08.2026 unmittelbar, in Deutschland ergänzt durch das VerpackDG. Von den Folgerechtsakten ist erst einer erlassen, Kennzeichnung und Rezyklatanteile sind noch Planungsthemen und keine Pflicht.",
+      "next_deadline": "2026-12-31"
+    }
+  ]
+}
