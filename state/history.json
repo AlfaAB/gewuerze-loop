@@ -343,6 +343,44 @@
           "source_url": "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50577-umflaggung-so-unterschiedlich-laeuft-der-umbau-der-tegut-filialen.html"
         }
       ]
+    },
+    {
+      "iso_week": "2026-W50",
+      "sent_date": "2026-12-09",
+      "items": [
+        {
+          "title": "Zimt: BVL findet zu viel Blei und Quecksilber, gemahlene Ware stärker belastet",
+          "short_id": "bvl-zimt-schwermetalle-2026",
+          "source_url": "https://www.bvl.bund.de/SharedDocs/Pressemitteilungen/01_lebensmittel/2026/PM_JPK_Schwermetalle.html"
+        },
+        {
+          "title": "Freihandelsabkommen EU und Indien: Unterzeichnung am 16. Dezember in Brüssel",
+          "short_id": "eu-indien-fta-unterzeichnung-2026-12",
+          "source_url": "https://www.vinetur.com/en/20261208112776/india-and-the-european-union-are-set-to-sign-a-trade-deal-on-dec-16.html"
+        },
+        {
+          "title": "Chili: Neuernte in Indien drückt Preise, sterilisiertes Pulver in den Niederlanden deutlich billiger",
+          "short_id": "chili-indien-neuernte-preise-dez-2026",
+          "source_url": "https://commodity-board.com/chilli-prices-ease-in-india-as-new-crop-arrivals-build-and-buying-slows"
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "McCormick kürt Hojicha zum Flavor of the Year 2027",
+          "short_id": "mccormick-flavor-of-the-year-2027-hojicha",
+          "source_url": "https://www.prnewswire.com/news-releases/mccormick-names-hojicha-the-2027-flavor-of-the-year-as-japanese-flavors-and-new-beverage-experiences-gain-momentum-302959853.html"
+        },
+        {
+          "title": "Kurkuma: Indien kühlt nach Rekord ab, ägyptisches Pulver zieht an",
+          "short_id": "kurkuma-indien-aegypten-preise-dez-2026",
+          "source_url": "https://commodity-board.com/egypt-turmeric-powder-surges-as-indian-benchmark-cools-from-record-highs"
+        },
+        {
+          "title": "Müller Fleisch steht offenbar zum Verkauf, Bigard gilt als Favorit",
+          "short_id": "mueller-fleisch-verkauf-bigard-2026",
+          "source_url": "https://lebensmittelpraxis.de/industrie-aktuell/fleisch/50672-schlachtbranche-steht-mueller-fleisch-zum-verkauf.html"
+        }
+      ]
     }
   ]
 }

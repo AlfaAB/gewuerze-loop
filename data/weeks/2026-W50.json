@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "iso_week": "2026-W50",
+  "year": 2026,
+  "week": 50,
+  "sent_date": "2026-12-09",
+  "lead": "Zimt: BVL findet zu viel Blei und Quecksilber, gemahlene Ware stärker belastet",
+  "items": [
+    {
+      "id": "bvl-zimt-schwermetalle-2026",
+      "category": "regularien",
+      "title": "Zimt: BVL findet zu viel Blei und Quecksilber, gemahlene Ware stärker belastet",
+      "summary": "Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit (BVL) hat in einer Pressemitteilung vom 3. Dezember 2026 Ergebnisse des Bundesweiten Überwachungsplans 2025 zu Schwermetallen in Zimt vorgestellt. Untersucht wurden 251 Proben, davon 189 gemahlener Zimt und 62 Zimtrinde. Beim Blei lagen 13 von 242 quantifizierbaren Proben über dem Höchstgehalt von 2,0 mg/kg (Maximum 9,03 mg/kg), beim Quecksilber 15 von 48 quantifizierbaren Proben über 0,02 mg/kg (Maximum 0,062 mg/kg); Chrom wurde bis 11,0 mg/kg gemessen, dafür gibt es keinen Höchstgehalt. Gemahlener Zimt war häufiger höher belastet; als mögliche Ursachen nennt das BVL Verunreinigung oder Verfälschung beim Pulver und Abrieb beim Vermahlen. Frandrup-Kuhr, kommissarischer Leiter der BVL-Abteilung Lebensmittelsicherheit, empfiehlt, dass die amtliche Kontrolle Zimtprodukte künftig verstärkt berücksichtigt.",
+      "relevance": {
+        "folgen": "Zimt steckt mitten in der Saison in Lebkuchen-, Glühwein- und Spekulatiusmischungen, und für 2027 ist mit mehr amtlichen Proben zu rechnen. Der Einkauf sollte die Lieferantenspezifikationen und Analysezertifikate für gemahlenen Zimt auf Blei und Quecksilber prüfen und gegebenenfalls eigene Stichproben veranlassen; da laut BVL auch das Vermahlen eine Ursache sein kann, gehört die eigene Mühle mit in die Betrachtung.",
+        "chance": "Keine direkte Produktidee; für B2B-Kunden lässt sich eine dokumentierte Schwermetallprüfung je Zimtcharge allenfalls als Qualitätsargument nutzen."
+      },
+      "source": {
+        "url": "https://www.bvl.bund.de/SharedDocs/Pressemitteilungen/01_lebensmittel/2026/PM_JPK_Schwermetalle.html",
+        "name": "BVL"
+      },
+      "tags": [
+        "zimt",
+        "blei",
+        "quecksilber",
+        "bvl"
+      ]
+    },
+    {
+      "id": "eu-indien-fta-unterzeichnung-2026-12",
+      "category": "markt",
+      "title": "Freihandelsabkommen EU und Indien: Unterzeichnung am 16. Dezember in Brüssel",
+      "summary": "Das indische Außenministerium hat am 7. Dezember angekündigt, dass Premierminister Modi und Kommissionspräsidentin von der Leyen das Freihandelsabkommen zwischen der EU und Indien am 16. Dezember in Brüssel unterzeichnen. Die Verhandlungen waren am 27. Januar abgeschlossen worden. Mit der Unterschrift tritt das Abkommen noch nicht in Kraft, die rechtlichen Verfahren und die Ratifizierung stehen noch aus.",
+      "relevance": {
+        "folgen": "Indien ist Hauptherkunft für Pfeffer, Kurkuma, Chili, Kreuzkümmel, Koriander und Kardamom; die direkte Zollersparnis bei Rohgewürzen dürfte nach unserer Einschätzung gering sein, weil viele davon vermutlich schon heute zollfrei eingeführt werden; die Prüfung der einzelnen Zolltarife steht aber noch aus. Interessanter sind voraussichtlich verarbeitete Produkte, Ölharze und die Zusammenarbeit bei nichttarifären Hemmnissen; vorerst Beobachtung, bis der Vertragstext und die Zollpläne vorliegen.",
+        "chance": "Keine direkte Produktidee."
+      },
+      "source": {
+        "url": "https://www.vinetur.com/en/20261208112776/india-and-the-european-union-are-set-to-sign-a-trade-deal-on-dec-16.html",
+        "name": "Vinetur"
+      },
+      "tags": [
+        "indien",
+        "freihandelsabkommen",
+        "zoelle",
+        "eu"
+      ]
+    },
+    {
+      "id": "chili-indien-neuernte-preise-dez-2026",
+      "category": "rohstoff",
+      "title": "Chili: Neuernte in Indien drückt Preise, sterilisiertes Pulver in den Niederlanden deutlich billiger",
+      "summary": "Laut CMB News vom 9. Dezember 2026 kommt in Andhra Pradesh, Telangana, Madhya Pradesh und Karnataka die neue Chiliernte auf die Märkte (Guntur, Khammam, Warangal, Byadgi). Die Sorte 334 notiert in Guntur bei etwa 270 bis 291 USD je Quintal; getrocknete ganze Chilis Grade A aus Andhra Pradesh liegen FOB stabil bei 2,25 EUR/kg. Sterilisiertes Chilipulver mit über 30.000 SHU fiel FCA Dordrecht von 4,35 auf 3,67 EUR/kg. Als Gründe nennt der Bericht größere Anbauflächen und abwartende Käufer; die Angaben sind Richtwerte eines Handelsdienstes.",
+      "relevance": {
+        "folgen": "Für Chilipulver und scharfe Mischungen öffnet sich ein Einkaufsfenster, besonders bei sterilisierter Ware ab Lager in den Niederlanden, die gegenüber dem Vorwert rund 16 Prozent günstiger ist. Bei Neuerntepartien sollte die Trocknungsqualität genau geprüft werden, denn der Bericht nennt sie selbst als Risiko.",
+        "chance": "Keine direkte Produktidee; die günstigere Chilibasis verbessert allenfalls die Kalkulation bestehender scharfer Mischungen."
+      },
+      "source": {
+        "url": "https://commodity-board.com/chilli-prices-ease-in-india-as-new-crop-arrivals-build-and-buying-slows",
+        "name": "CMB News"
+      },
+      "tags": [
+        "chili",
+        "indien",
+        "guntur",
+        "preise"
+      ]
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": "mccormick-flavor-of-the-year-2027-hojicha",
+      "title": "McCormick kürt Hojicha zum Flavor of the Year 2027",
+      "summary": "McCormick nennt gerösteten japanischen Grüntee als Geschmack des Jahres 2027 und dazu die Trends Drink the Dish, Ferment Forward und Botanicals & Beyond; limitierte Produkte sind angekündigt, aber noch ohne Details.",
+      "source": {
+        "url": "https://www.prnewswire.com/news-releases/mccormick-names-hojicha-the-2027-flavor-of-the-year-as-japanese-flavors-and-new-beverage-experiences-gain-momentum-302959853.html",
+        "name": "McCormick (PR Newswire)"
+      },
+      "tags": [
+        "mccormick",
+        "hojicha",
+        "trends"
+      ]
+    },
+    {
+      "id": "kurkuma-indien-aegypten-preise-dez-2026",
+      "title": "Kurkuma: Indien kühlt nach Rekord ab, ägyptisches Pulver zieht an",
+      "summary": "Finger-Kurkuma in Nizamabad fiel laut CMB News von knapp 28.000 INR je Quintal Mitte November auf etwa 18.500 bis 19.000 INR, während ägyptisches Kurkumapulver FOB Fayoum von 2,45 auf 2,87 EUR/kg stieg; ein Richtwert für die Wahl der Herkunft im Einkauf.",
+      "source": {
+        "url": "https://commodity-board.com/egypt-turmeric-powder-surges-as-indian-benchmark-cools-from-record-highs",
+        "name": "CMB News"
+      },
+      "tags": [
+        "kurkuma",
+        "indien",
+        "aegypten"
+      ]
+    },
+    {
+      "id": "mueller-fleisch-verkauf-bigard-2026",
+      "title": "Müller Fleisch steht offenbar zum Verkauf, Bigard gilt als Favorit",
+      "summary": "Laut Lebensmittel Praxis unter Berufung auf das Handelsblatt sollen Müller Fleisch (2025: 683 Mio. Euro Umsatz, 5,5 Mio. Euro Verlust) und Bayreuther Fleisch verkauft werden, die Groupe Bigard gilt als wahrscheinlicher Käufer; die Konsolidierung bei Fleischverarbeitern betrifft unseren B2B-Kundenkreis.",
+      "source": {
+        "url": "https://lebensmittelpraxis.de/industrie-aktuell/fleisch/50672-schlachtbranche-steht-mueller-fleisch-zum-verkauf.html",
+        "name": "Lebensmittel Praxis"
+      },
+      "tags": [
+        "mueller fleisch",
+        "bigard",
+        "fleischindustrie"
+      ]
+    }
+  ],
+  "standing": [
+    {
+      "id": "ppwr",
+      "label": "PPWR",
+      "status": "neu",
+      "summary": "Rat und Parlament haben sich am 1. Dezember 2026 vorläufig darauf geeinigt, dass Erzeuger, die in einem anderen Mitgliedstaat weniger als 1 Tonne Verpackungen pro Jahr in Verkehr bringen, dort bis 1.1.2032 keinen EPR-Bevollmächtigten benennen müssen; die förmliche Annahme steht noch aus. Zugleich plant die Kommission laut foodtimes.eu (21.11.2026) den Durchführungsrechtsakt zur harmonisierten Kennzeichnung jetzt erst für das zweite Quartal 2027, sodass sich die Kennzeichnungspflicht weiter nach hinten verschiebt. Unabhängig davon steht eine Frist an: Nach § 68 Abs. 1 VerpackDG (laut PPWR-Monitoring von packaging journal, 13.11.2026) laufen Systembeteiligungen nach altem Recht spätestens am 31.12.2026 aus, die eigenen Verträge sollten daraufhin geprüft werden.",
+      "source": {
+        "url": "https://packaging-journal.de/en/ppwr-eu-agrees-to-relax-the-delegation-of-power/",
+        "name": "packaging journal"
+      },
+      "next_deadline": "2026-12-31"
+    }
+  ]
+}

@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T07:13:19.214Z",
+  "generated_at": "2026-12-09T07:12:31.562Z",
   "weeks": [
+    {
+      "iso_week": "2026-W50",
+      "year": 2026,
+      "week": 50,
+      "sent_date": "2026-12-09",
+      "lead": "Zimt: BVL findet zu viel Blei und Quecksilber, gemahlene Ware stärker belastet",
+      "item_count": 3,
+      "quick_hit_count": 3
+    },
     {
       "iso_week": "2026-W49",
       "year": 2026,
