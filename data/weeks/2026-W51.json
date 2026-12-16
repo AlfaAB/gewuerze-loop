@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "iso_week": "2026-W51",
+  "year": 2026,
+  "week": 51,
+  "sent_date": "2026-12-16",
+  "lead": "Mineralöl in Gewürzen: EU setzt erstmals MOAH-Höchstgehalte, Geltung ab 1. Januar 2027",
+  "items": [
+    {
+      "id": "moah-hoechstgehalte-eu-2026-2695",
+      "category": "regularien",
+      "title": "Mineralöl in Gewürzen: EU setzt erstmals MOAH-Höchstgehalte, Geltung ab 1. Januar 2027",
+      "summary": "Die Verordnung (EU) 2026/2695 vom 08.12.2026 ändert die Kontaminanten-Verordnung (EU) 2023/915 und führt erstmals EU-Höchstgehalte für aromatische Mineralölkohlenwasserstoffe (MOAH) ein. Sie wurde am 09.12.2026 im Amtsblatt veröffentlicht, tritt am 29.12.2026 in Kraft und gilt gestaffelt ab 01.01.2027. Laut der Labor-Zusammenfassung von Mérieux NutriSciences liegt der Höchstgehalt für Gewürze und getrocknete Kräuter bei 10,0 mg/kg MOAH (C10 bis C50) und sinkt ab 2030 auf 5,0 mg/kg. Nummer, Veröffentlichung und Geltungsbeginn hat ChemLinked am 10.12. bestätigt. Den Amtsblatt-Text selbst hat die Recherche nicht gelesen, und ob es eine Abverkaufsregel für bereits hergestellte Ware gibt, ist noch offen.",
+      "relevance": {
+        "folgen": "Ab Januar ist MOAH ein rechtlich verbindlicher Grenzwert für unsere Rohware und unsere fertigen Mischungen. Spezifikationen und Lieferantenzertifikate sollten jetzt um MOAH ergänzt, kritische Rohstoffe und Jute- oder Recyclingkarton-Verpackungen stichprobenartig analysiert und die Frage der Übergangsregel am Amtsblatt-Text geklärt werden. Der halbierte Wert ab 2030 betrifft auch die Wahl der Verpackung.",
+        "chance": "Keine direkte Produktidee. Im B2B-Vertrieb können geprüfte MOAH-Werte aber als Qualitätsnachweis gegenüber Herstellerkunden dienen."
+      },
+      "source": {
+        "url": "https://www.merieuxnutrisciences.com/de/neue-eu-hoechstgehalte-moah-und-richtwerte-fu-mosh-ab-2027/",
+        "name": "Mérieux NutriSciences"
+      },
+      "tags": [
+        "moah",
+        "mineraloel",
+        "kontaminanten",
+        "2023/915"
+      ],
+      "deadline": "2027-01-01"
+    },
+    {
+      "id": "drewry-wci-anstieg-dez-2026",
+      "category": "rohstoff",
+      "title": "Containerfracht: Raten Asien-Europa steigen, Drewry erwartet weiteren Anstieg",
+      "summary": "Der World Container Index von Drewry stieg am 10.12.2026 um 1 % auf 4.358 USD je 40-Fuß-Container. Auf der Strecke Shanghai-Rotterdam legten die Raten um 6 % auf 4.244 USD zu, auf Shanghai-Genua um 4 % auf 5.793 USD. Drewry erwartet weiter steigende Raten zwischen Asien und Europa und nennt als Gründe die Nachfrage vor dem chinesischen Neujahr, ausgefallene Abfahrten (Blank Sailings) und Staus in europäischen Häfen.",
+      "relevance": {
+        "folgen": "Ein Großteil unserer Rohware kommt per Container aus Asien, deshalb schlägt der Anstieg direkt auf die Einstandspreise im ersten Quartal durch. Sendungen, die vor dem chinesischen Neujahr fällig sind, sollten jetzt gebucht und die Frachtkosten in den Preiskalkulationen für 2027 neu angesetzt werden.",
+        "chance": "Keine direkte Produktidee."
+      },
+      "source": {
+        "url": "https://www.drewry.co.uk/WCI",
+        "name": "Drewry"
+      },
+      "tags": [
+        "fracht",
+        "container",
+        "asien",
+        "drewry"
+      ]
+    },
+    {
+      "id": "weihnachtssortiment-gewuerze-wettbewerb-2026",
+      "category": "produkt",
+      "title": "Weihnachtssortiment im Handel: Wettbewerber setzen auf neue Pfeffer, Verpackungskonzepte und Saisonbausteine",
+      "summary": "Die Lebensmittel Praxis hat das Weihnachtssortiment der Gewürzanbieter untersucht. Ankerkraut bietet Glühwein- und Kinderpunsch-Mischungen sowie Limited Editions an und plant ab 2027 mit dem neuen Vertriebspartner Petri/Food17 saisonale Sortimentsbausteine. Fuchs zeigt ein Verpackungskonzept mit austauschbaren Aufsätzen, darunter eine Keramikmühle, setzt auf Kampot-Pfeffer und regt als neue Ideen Tonkabohne und langen Pfeffer für Spekulatius an. Hartkorn setzt auf fermentierten Pfeffer, Rauchsalz, Chipotle, Kala Namak und Ras el Hanout. Nach Angaben des Fachverbands der Gewürzindustrie ist der Importwert zuletzt stärker gestiegen als die Importmenge (konkrete Zahlen nennt der Artikel nicht), und die Hersteller müssten den Mehrwert erklären, um höhere Preise durchzusetzen.",
+      "relevance": {
+        "folgen": "Im Handel bauen die großen Marken ihre Saisonsortimente und Verpackungssysteme aus, und Ankerkraut erweitert mit dem neuen Vertriebspartner ab 2027 die Reichweite. Das erhöht den Wettbewerbsdruck auf unser B2C-Sortiment. Der Hinweis des Fachverbands bestätigt, dass höhere Einkaufspreise nur mit klar erkennbarem Mehrwert an den Handel weitergegeben werden können.",
+        "chance": "Für die Saison 2027 käme eine kleine Wintermischungs-Linie in Frage, etwa mit langem Pfeffer, Tonkabohne oder fermentiertem Pfeffer, die früh im Jahr mit dem Handel abgestimmt wird. Prüfen ließe sich auch ein Nachfüllkonzept für bestehende Mühlen."
+      },
+      "source": {
+        "url": "https://lebensmittelpraxis.de/industrie-aktuell/sortiment/50640-gewuerze-im-weihnachtsgeschaeft-was-neben-zimt-und-nelken-ins-festtagssortiment-gehoert.html",
+        "name": "Lebensmittel Praxis"
+      },
+      "tags": [
+        "ankerkraut",
+        "fuchs",
+        "hartkorn",
+        "saisonsortiment"
+      ]
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": "mccormick-unilever-suedafrika-eu-anmeldung-2026",
+      "title": "McCormick und Unilever Foods: Südafrika gibt Übernahme mit Auflagen frei",
+      "summary": "Die südafrikanische Wettbewerbskommission hat den dortigen Teil der Übernahme am 09.12. unter Auflagen freigegeben: keine fusionsbedingten Entlassungen und Erhalt der lokalen Produktion; das letzte Wort hat das Competition Tribunal. Laut EU Law Live hat die EU-Kommission zudem die am 30.11. eingegangene Anmeldung veröffentlicht, die Prüfung für den europäischen Markt läuft also.",
+      "source": {
+        "url": "https://www.businessday.co.za/companies/insights/2026-12-09-mccormick-barred-from-ending-local-production-in-unilever-deal/",
+        "name": "BusinessDay"
+      },
+      "tags": [
+        "mccormick",
+        "unilever",
+        "knorr",
+        "fusionskontrolle"
+      ]
+    },
+    {
+      "id": "hde-handelsreport-eigenmarken-2026",
+      "title": "HDE-Handelsreport: Eigenmarken bei fast 28 Prozent Umsatzanteil",
+      "summary": "Laut HDE erreichten Eigenmarken 2025 fast 28 % Umsatzanteil im Lebensmittel- und Drogeriehandel, ihr Umsatz wuchs von 2021 bis 2025 um 37 %, und rund 90 % der Verbraucher kaufen sie regelmäßig. Das ist ein wichtiger Hinweis auf die Verhandlungsposition des Handels und auf die Chancen der Handelsmarkenfertigung, auch wenn Gewürze nicht gesondert ausgewiesen sind.",
+      "source": {
+        "url": "https://einzelhandel.de/presse/aktuellemeldungen/15473-hde-handelsreport-verbraucher-sparen-durch-handelsmarken-jaehrlich-milliarden-euro-beim-lebensmitteleinkauf",
+        "name": "HDE"
+      },
+      "tags": [
+        "eigenmarken",
+        "handel",
+        "hde"
+      ]
+    },
+    {
+      "id": "schani-chili-neonikotinoide-rueckruf-2026",
+      "title": "Rückruf: Nicht zugelassene Neonikotinoide in SCHANI Chilli Powder",
+      "summary": "Global Foods Trading ruft SCHANI Chilli Powder Extra Hot (100 g, 400 g, 1 kg, Lose SCCHP250812-1 bis -3, MHD 31.08.2027) wegen Clothianidin und Thiamethoxam zurück. Das ist ein Anlass, Rückstandsanalysen für Chili-Rohware auch auf diese in der EU nicht zugelassenen Wirkstoffe auszudehnen.",
+      "source": {
+        "url": "https://www.produktwarnung.eu/2026/12/14/rueckruf-insektizide-in-schani-chilli-powder-extra-hot/39782",
+        "name": "Produktwarnung.eu"
+      },
+      "tags": [
+        "chili",
+        "rueckruf",
+        "clothianidin",
+        "thiamethoxam"
+      ]
+    }
+  ],
+  "standing": [
+    {
+      "id": "ppwr",
+      "label": "PPWR",
+      "status": "neu",
+      "summary": "Neu gegenüber dem Grundstand vom 11.10.2026: Am 19.10.2026 hat die Kommission laut Reguly (Sekundärquelle, 29.10.2026) die geplante Annahme des Durchführungsrechtsakts zur harmonisierten Kennzeichnung vom 4. Quartal 2026 auf das 2. Quartal 2027 verschoben. Die Kennzeichnungspflicht greift zum 12.08.2028 oder 24 Monate nach Inkrafttreten des Rechtsakts, je nachdem, was später liegt, also voraussichtlich etwa 2029; eine Umstellung der Etiketten ist vorerst nicht dringend. In der Berichtswoche selbst gab es keine weitere Änderung. Als nächster Termin wird laut Grundstand zum 31.12.2026 die Methodik für Rezyklatanteile erwartet; angenommen war sie bis 16.12. nach den gefundenen Quellen noch nicht.",
+      "source": {
+        "url": "https://www.reguly.de/wissen/ppwr-kennzeichnung-verschoben",
+        "name": "Reguly"
+      },
+      "next_deadline": "2026-12-31"
+    }
+  ]
+}

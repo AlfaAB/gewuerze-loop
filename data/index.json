@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T07:12:31.562Z",
+  "generated_at": "2026-12-16T07:14:01.216Z",
   "weeks": [
+    {
+      "iso_week": "2026-W51",
+      "year": 2026,
+      "week": 51,
+      "sent_date": "2026-12-16",
+      "lead": "Mineralöl in Gewürzen: EU setzt erstmals MOAH-Höchstgehalte, Geltung ab 1. Januar 2027",
+      "item_count": 3,
+      "quick_hit_count": 3
+    },
     {
       "iso_week": "2026-W50",
       "year": 2026,

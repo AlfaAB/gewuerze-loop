@@ -381,6 +381,44 @@
           "source_url": "https://lebensmittelpraxis.de/industrie-aktuell/fleisch/50672-schlachtbranche-steht-mueller-fleisch-zum-verkauf.html"
         }
       ]
+    },
+    {
+      "iso_week": "2026-W51",
+      "sent_date": "2026-12-16",
+      "items": [
+        {
+          "title": "Mineralöl in Gewürzen: EU setzt erstmals MOAH-Höchstgehalte, Geltung ab 1. Januar 2027",
+          "short_id": "moah-hoechstgehalte-eu-2026-2695",
+          "source_url": "https://www.merieuxnutrisciences.com/de/neue-eu-hoechstgehalte-moah-und-richtwerte-fu-mosh-ab-2027/"
+        },
+        {
+          "title": "Containerfracht: Raten Asien-Europa steigen, Drewry erwartet weiteren Anstieg",
+          "short_id": "drewry-wci-anstieg-dez-2026",
+          "source_url": "https://www.drewry.co.uk/WCI"
+        },
+        {
+          "title": "Weihnachtssortiment im Handel: Wettbewerber setzen auf neue Pfeffer, Verpackungskonzepte und Saisonbausteine",
+          "short_id": "weihnachtssortiment-gewuerze-wettbewerb-2026",
+          "source_url": "https://lebensmittelpraxis.de/industrie-aktuell/sortiment/50640-gewuerze-im-weihnachtsgeschaeft-was-neben-zimt-und-nelken-ins-festtagssortiment-gehoert.html"
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "McCormick und Unilever Foods: Südafrika gibt Übernahme mit Auflagen frei",
+          "short_id": "mccormick-unilever-suedafrika-eu-anmeldung-2026",
+          "source_url": "https://www.businessday.co.za/companies/insights/2026-12-09-mccormick-barred-from-ending-local-production-in-unilever-deal/"
+        },
+        {
+          "title": "HDE-Handelsreport: Eigenmarken bei fast 28 Prozent Umsatzanteil",
+          "short_id": "hde-handelsreport-eigenmarken-2026",
+          "source_url": "https://einzelhandel.de/presse/aktuellemeldungen/15473-hde-handelsreport-verbraucher-sparen-durch-handelsmarken-jaehrlich-milliarden-euro-beim-lebensmitteleinkauf"
+        },
+        {
+          "title": "Rückruf: Nicht zugelassene Neonikotinoide in SCHANI Chilli Powder",
+          "short_id": "schani-chili-neonikotinoide-rueckruf-2026",
+          "source_url": "https://www.produktwarnung.eu/2026/12/14/rueckruf-insektizide-in-schani-chilli-powder-extra-hot/39782"
+        }
+      ]
     }
   ]
 }
