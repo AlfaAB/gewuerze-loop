@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T07:14:01.216Z",
+  "generated_at": "2026-12-23T07:17:10.825Z",
   "weeks": [
+    {
+      "iso_week": "2026-W52",
+      "year": 2026,
+      "week": 52,
+      "sent_date": "2026-12-23",
+      "lead": "Druckfarben auf Lebensmittelverpackungen: Neue deutsche Regelung gilt ab 1. Januar 2027",
+      "item_count": 3,
+      "quick_hit_count": 3
+    },
     {
       "iso_week": "2026-W51",
       "year": 2026,

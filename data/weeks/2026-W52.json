@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "iso_week": "2026-W52",
+  "year": 2026,
+  "week": 52,
+  "sent_date": "2026-12-23",
+  "lead": "Druckfarben auf Lebensmittelverpackungen: Neue deutsche Regelung gilt ab 1. Januar 2027",
+  "items": [
+    {
+      "id": "druckfarbenregelung-bedarfsgegenstaende-2027",
+      "category": "regularien",
+      "title": "Druckfarben auf Lebensmittelverpackungen: Neue deutsche Regelung gilt ab 1. Januar 2027",
+      "summary": "Die Druckfarbenregelung der Bedarfsgegenständeverordnung gilt ab dem 1. Januar 2027. Sie wurde 2021 verkündet, ihr Geltungsbeginn wurde dann um ein Jahr verschoben. Die Regelung stellt verbindliche Anforderungen an die Auswahl von Druckfarben und Drucklacken für Lebensmittelverpackungen sowie an Konformitätsbewertung und Dokumentation. Die Meldung ist vom Oktober und teilweise nur für Mitglieder zugänglich. Ausgewertet wurde der frei sichtbare Teil.",
+      "relevance": {
+        "folgen": "Bedruckte Verpackungen gehören bei Mischungen und Abfüllung zum Alltag. Bis Jahresende sollten die Konformitätsnachweise von Verpackungslieferanten und Druckereien vorliegen und in der eigenen Dokumentation abgelegt sein, damit bei einer Kontrolle ab Januar nichts fehlt.",
+        "chance": "keine direkte Produktidee"
+      },
+      "source": {
+        "url": "https://www.dmpi-bw.de/news/2026/druckfarbenregelung-fuer-lebensmittelverpackungen-gilt-ab-januar-2027.php",
+        "name": "dmpi-bw.de"
+      },
+      "tags": [
+        "verpackung",
+        "druckfarben",
+        "bedarfsgegenstaendeverordnung"
+      ],
+      "deadline": "2027-01-01"
+    },
+    {
+      "id": "just-spices-kraft-heinz-sortiment-2027",
+      "category": "markt",
+      "title": "Just Spices: Kraft Heinz kürzt von 330 auf rund 40 Gewürze und erwartet 2027 erstmals Gewinn",
+      "summary": "Kraft Heinz hat bei Just Spices Sortiment und Vertriebskanäle stark verkleinert: Von früher 330 Gewürzen bleiben rund 40. Laut cash.at setzt die Marke künftig auf ein fokussiertes Portfolio und den stationären Handel. Auf Anfrage der Lebensmittel Zeitung sagte der Konzern: „Wir gehen davon aus, dass Just Spices ab 2027 profitabel wirtschaften wird.“ Umsatz und Abschreibungen nennen die frei lesbaren Anrisse nicht.",
+      "relevance": {
+        "folgen": "Eine bekannte Marke zieht sich auf wenige Renner im Handel zurück. Das macht den Wettbewerb um Regalplatz bei Standardmischungen härter, lässt bei Nischen- und Trendmischungen aber Platz frei.",
+        "chance": "Prüfen, ob sich Handelspartnern oder für Eigenmarken Spezial- und Trendmischungen anbieten lassen, die durch die Verkleinerung wegfallen. Welche Artikel genau gestrichen werden, nennt die Quelle nicht."
+      },
+      "source": {
+        "url": "https://www.cash.at/industrie/just-spices-soll-2027-erstmals-profitabel-arbeiten-677525",
+        "name": "cash.at"
+      },
+      "tags": [
+        "just spices",
+        "kraft heinz",
+        "handel",
+        "wettbewerb"
+      ]
+    },
+    {
+      "id": "eurostat-eu-gewuerzimporte-2025",
+      "category": "rohstoff",
+      "title": "EU-Gewürzimporte 2025: 407.400 Tonnen, Paprika und Ingwer überwiegend aus China",
+      "summary": "Laut Eurostat hat die EU 2025 rund 407.400 Tonnen Gewürze aus Drittländern eingeführt. Das sind 2,9 % mehr als 2024 und 51,1 % mehr als 2015. Die größten Posten waren Ingwer mit 139.000 t (58 % aus China), Paprika mit 125.900 t (73 % aus China) und Pfeffer mit 64.300 t (64 % aus Vietnam). Kurkuma kam auf 20.800 t, ein Plus von 133 % gegenüber 2015, davon 72 % aus Indien. Zimt kam auf 17.900 t, vor allem aus Vietnam (34 %) und Indonesien (32 %).",
+      "relevance": {
+        "folgen": "Bei mehreren Hauptrohstoffen hängt die Versorgung der EU überwiegend an einem einzigen Herkunftsland. Ernteausfälle, Exportauflagen oder Rückstandsprobleme dort schlagen direkt auf Preis und Verfügbarkeit durch. Für Paprika, Ingwer, Pfeffer und Kurkuma lohnt sich ein Blick auf Zweitquellen.",
+        "chance": "keine direkte Produktidee. Allenfalls bestätigt der starke Zuwachs bei Kurkuma die Nachfrage nach Mischungen mit Kurkuma als Hauptzutat."
+      },
+      "source": {
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-1",
+        "name": "Eurostat"
+      },
+      "tags": [
+        "import",
+        "china",
+        "vietnam",
+        "paprika"
+      ]
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": "avo-werke-herold-geschaeftsfuehrung-2027",
+      "title": "Avo-Werke holen Mercedes-Managerin in die Geschäftsführung",
+      "summary": "Anne Herold übernimmt bei Avo-Werke August Beisse (Belm) zum 1.1.2027 Vertrieb, Marketing und Personal und soll den Wettbewerber im Ausland wachsen lassen. Laut Lebensmittel Praxis hatte Avo bereits 12 Mio. Euro für ein zweites Trockenwerk angekündigt, das die Kapazität verdoppeln soll.",
+      "source": {
+        "url": "https://afz.fleischwirtschaft.de/maerkte/nachrichten/gewuerzindustrie-herold-verstaerkt-avo-68026",
+        "name": "afz allgemeine fleischer zeitung"
+      },
+      "tags": [
+        "avo-werke",
+        "personalie",
+        "wettbewerb"
+      ]
+    },
+    {
+      "id": "eit-food-studie-natuerlichkeit-upf-2026",
+      "title": "EIT-Food-Studie: 70 % kaufen bewusst ganze Zutaten statt Vorgemischtem",
+      "summary": "In einer Befragung von 3.023 Verbrauchern aus sechs EU-Ländern (ohne Deutschland) lehnen 72 % Produkte mit unbekannten Zutaten ab, und 70 % greifen bewusst zu ganzen Zutaten statt vorgemischten Produkten (2023: 57 %). Für Mischungen spricht das für kurze, klare Zutatenlisten.",
+      "source": {
+        "url": "https://www.foodingredientsfirst.com/news/european-consumers-ultra-processed-foods.html",
+        "name": "FoodIngredientsFirst"
+      },
+      "tags": [
+        "verbraucher",
+        "clean label",
+        "studie"
+      ]
+    },
+    {
+      "id": "rasff-kw51-thymian-kreuzkuemmel-2026",
+      "title": "RASFF KW 51: Salmonellen in Thymian, PA in Kreuzkümmel",
+      "summary": "In der Woche vom 14. bis 20.12. gab es EU-Schnellwarnungen zu Salmonellen in getrocknetem Thymian aus Ägypten, Pyrrolizidinalkaloiden in Kreuzkümmel aus Indien und Pirimiphos-methyl in Sesam aus Indien. Das ist ein Hinweis für die Wareneingangskontrolle. Die Angaben stammen aus einem Aggregator und wurden nicht direkt im RASFF-Portal geprüft.",
+      "source": {
+        "url": "https://originalert.com/digest/2026-W51",
+        "name": "OriginAlert"
+      },
+      "tags": [
+        "rasff",
+        "thymian",
+        "kreuzkuemmel",
+        "indien"
+      ]
+    }
+  ],
+  "standing": [
+    {
+      "id": "ppwr",
+      "label": "PPWR",
+      "status": "neu",
+      "summary": "Der Rat hat am 17.12.2026 im schriftlichen Verfahren die Verordnung angenommen, die die Pflicht zum EPR-Bevollmächtigten aussetzt; Registrierung, Meldung und Entgelte bleiben bestehen. Laut IHK Lüneburg-Wolfsburg betrifft das Art. 45 Abs. 3 PPWR und Hersteller mit weniger als 1 t Verpackungen pro Jahr und Mitgliedstaat; das Parlament hatte am 15.12. zugestimmt, in Kraft tritt die Regelung drei Tage nach Veröffentlichung im Amtsblatt. Für kleine Liefermengen ins EU-Ausland fallen damit Kosten und Verwaltungsaufwand weg. Laut reguly.de (Sekundärquelle) hat die Kommission den Rechtsakt zur Kennzeichnung auf das zweite Quartal 2027 verschoben, die Kennzeichnungspflicht kommt damit frühestens 2028. Die nächste Frist am 31.12.2026 betrifft die erwartete Methodik für Rezyklatanteile; erlassen ist sie laut Kommissionsseite noch nicht.",
+      "source": {
+        "url": "https://data.consilium.europa.eu/doc/document/CM-5508-2026-INIT/en/pdf",
+        "name": "Rat der Europäischen Union"
+      },
+      "next_deadline": "2026-12-31"
+    }
+  ]
+}

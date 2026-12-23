@@ -419,6 +419,44 @@
           "source_url": "https://www.produktwarnung.eu/2026/12/14/rueckruf-insektizide-in-schani-chilli-powder-extra-hot/39782"
         }
       ]
+    },
+    {
+      "iso_week": "2026-W52",
+      "sent_date": "2026-12-23",
+      "items": [
+        {
+          "title": "Druckfarben auf Lebensmittelverpackungen: Neue deutsche Regelung gilt ab 1. Januar 2027",
+          "short_id": "druckfarbenregelung-bedarfsgegenstaende-2027",
+          "source_url": "https://www.dmpi-bw.de/news/2026/druckfarbenregelung-fuer-lebensmittelverpackungen-gilt-ab-januar-2027.php"
+        },
+        {
+          "title": "Just Spices: Kraft Heinz kürzt von 330 auf rund 40 Gewürze und erwartet 2027 erstmals Gewinn",
+          "short_id": "just-spices-kraft-heinz-sortiment-2027",
+          "source_url": "https://www.cash.at/industrie/just-spices-soll-2027-erstmals-profitabel-arbeiten-677525"
+        },
+        {
+          "title": "EU-Gewürzimporte 2025: 407.400 Tonnen, Paprika und Ingwer überwiegend aus China",
+          "short_id": "eurostat-eu-gewuerzimporte-2025",
+          "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-1"
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "Avo-Werke holen Mercedes-Managerin in die Geschäftsführung",
+          "short_id": "avo-werke-herold-geschaeftsfuehrung-2027",
+          "source_url": "https://afz.fleischwirtschaft.de/maerkte/nachrichten/gewuerzindustrie-herold-verstaerkt-avo-68026"
+        },
+        {
+          "title": "EIT-Food-Studie: 70 % kaufen bewusst ganze Zutaten statt Vorgemischtem",
+          "short_id": "eit-food-studie-natuerlichkeit-upf-2026",
+          "source_url": "https://www.foodingredientsfirst.com/news/european-consumers-ultra-processed-foods.html"
+        },
+        {
+          "title": "RASFF KW 51: Salmonellen in Thymian, PA in Kreuzkümmel",
+          "short_id": "rasff-kw51-thymian-kreuzkuemmel-2026",
+          "source_url": "https://originalert.com/digest/2026-W51"
+        }
+      ]
     }
   ]
 }
